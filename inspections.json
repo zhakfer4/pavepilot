@@ -1,0 +1,10 @@
+[
+ {"id":"P-101","road":"Oak Avenue","condition":2,"traffic":5,"type":"Pothole","status":"Open","notes":"Two deep potholes near the eastbound bus stop. Drivers are swerving around standing water."},
+ {"id":"P-102","road":"Cedar Street","condition":4,"traffic":2,"type":"Longitudinal cracking","status":"Open","notes":"Hairline longitudinal cracks along the centerline; no reported drainage issues."},
+ {"id":"P-103","road":"River Road","condition":1,"traffic":4,"type":"Rutting","status":"Open","notes":"Severe wheel-path rutting and ponding after rain; route serves a school entrance."},
+ {"id":"P-104","road":"Maple Lane","condition":3,"traffic":2,"type":"Edge cracking","status":"Open","notes":"Edge cracking near unpaved shoulder; minor erosion and vegetation observed."},
+ {"id":"P-105","road":"Hill Drive","condition":5,"traffic":3,"type":"Surface wear","status":"Closed","notes":"Previously patched surface in good condition; follow-up completed."},
+ {"id":"P-106","road":"Park Boulevard","condition":2,"traffic":3,"type":"Alligator cracking","status":"Open","notes":"Interconnected cracking near intersection and pedestrian crossing."},
+ {"id":"P-107","road":"Lake Street","condition":3,"traffic":4,"type":"Drainage","status":"Open","notes":"Blocked drainage inlet with standing water along curb after storm."},
+ {"id":"P-108","road":"Pine Court","condition":4,"traffic":1,"type":"Surface wear","status":"Open","notes":"Minor surface raveling on residential cul-de-sac."}
+]
